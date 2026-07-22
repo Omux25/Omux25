@@ -1,73 +1,85 @@
 <div align="center">
 
-# Hi there, I'm Salmane! 👋
+# Hi, I'm Salmane 👋
 
-### Backend Developer & Cybersecurity Enthusiast
-*Software Engineering Student (3IIRO) at EMSI Orangers*
+### Software engineering student building backend systems, secure developer tooling, and native desktop applications
 
-[![](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/u/0/?fs=1&to=salmaneworks@gmail.com&tf=cm) &nbsp; [![](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmaneelhjouji/)
+Based in Casablanca, Morocco · Studying Software Engineering at EMSI Orangers
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmaneworks@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmaneelhjouji/)
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### About me
 
-I'm a 3rd-year student with a passion for **Backend Development**, **Linux internals**, and **DevSecOps**. I love building robust tools, automating my environment, and solving logic puzzles in code.
+I build practical software with a focus on **backend engineering**, **systems**, and **security**. My recent work ranges from Django APIs and collaborative web platforms to native Windows applications built with Rust and Tauri.
 
-- 🔭 **Working on:**
-  - Sharpening **Cybersecurity** skills with CTFs and VM labs.
-  - Automating my daily workflow with **Bash scripts**.
-
-- 🌱 **Learning:**
-  - **Cybersecurity**: Linux forensics, steganography, and securing web apps.
-  - **Advanced C++**: Deep diving into OOP concepts and memory management.
-  - **DevSecOps**: Exploring Docker containerization and secure deployment pipelines.
-
-- 🎯 **Goal:** Securing a **Cybersecurity** or **DevSecOps Internship** for Summer 2026.
+- 🔭 Currently building backend and desktop projects with **Rust**, **Django**, and **TypeScript**
+- 🔐 Exploring **web security**, **Linux internals**, and **DevSecOps** through CTFs and isolated VM labs
+- 🧰 Comfortable developing on **Windows** and using **Linux** for backend work, scripting, and security labs
+- 🎯 Open to **backend, cybersecurity, and DevSecOps internship or junior opportunities**
 
 ---
 
-### 🛠️ Tech Stack
+### Featured projects
 
-| **Languages** | **Frameworks & DB** | **Tools & OS** |
-| :--- | :--- | :--- |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%233178C6.svg?style=flat-square&logo=typescript&logoColor=white) | ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=flat-square&logo=symfony&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC292B?style=flat-square&logo=microsoftsqlserver&logoColor=white) | ![Linux Mint](https://img.shields.io/badge/Linux_Mint-87CF3E?style=flat-square&logo=linux-mint&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=flat-square&logo=GNU%20Bash&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=flat-square&logo=bun&logoColor=white) |
+#### 🖥️ [Gemini Desktop](https://github.com/Omux25/gemini-desktop)
 
----
+> **Rust · Tauri v2 · Svelte 5 · TypeScript**
 
-### 🚀 Featured Projects
+A fast native Windows client for Google Gemini, designed around a lightweight desktop experience, global shortcuts, and efficient resource usage.
 
-#### 🛒 [Crafted-Symfony](https://github.com/Omux25/Crafted-Symfony)
-> *Symfony 8, Tailwind, PostgreSQL*
->
-> A specialized e-commerce platform for artisanal goods.
-> * **Features:** Vendor dashboards, role-based access control, and a visual-first customer UI.
+#### 👥 [iJoin](https://github.com/Omux25/ijoin)
 
-#### 📊 [Techstore-Dashboard](https://github.com/Omux25/Techstore-Dashboard)
-> *PHP, jQuery, Oracle PL/SQL*
->
-> An administrative inventory system for tech products.
-> * **Features:** Complex CRUD operations, Oracle database integration, and dynamic frontend updates.
+> **Django 6 · Django Ninja · PostgreSQL · JWT · pytest**
 
-#### 🚗 [Vehicle-Management-System](https://github.com/Omux25/Vehicle-Management-System)
-> *C Language, Makefiles*
->
-> A lightweight terminal-based record manager.
-> * **Tech:** Implements Doubly Linked Lists and custom structs for efficient memory usage.
+A community-first social platform where users discover and join thematic groups. It includes role-aware membership flows, invitations, notifications, an explore feed, interactive API documentation, and property-based tests.
+
+#### 🛒 [Crafted Symfony](https://github.com/Omux25/crafted-symfony)
+
+> **Symfony · Twig · PostgreSQL · Tailwind CSS**
+
+An e-commerce platform for artisanal products featuring vendor dashboards, role-based access control, and a visual-first storefront.
+
+#### 📊 [TechStore Dashboard](https://github.com/Omux25/techstore-dashboard)
+
+> **Vanilla JavaScript · Custom CSS · Chart.js · LocalStorage**
+
+A zero-framework e-commerce back-office SPA with inventory CRUD, live analytics, dark mode, modular CSS, and persistent local data.
 
 ---
 
-### 💻 My Environment
-* I work mostly on **Windows**, but occasionally use **Linux Mint**.
-* I rely on **Virtual Machines (VMs)** to practice security challenges and isolate my testing environments.
+### Core toolkit
+
+**Languages**
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Backend and data**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+**Tools and platforms**
+
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
-
-### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Omux25&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omux25&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" />
-</div>
 
+Interested in collaborating or discussing an opportunity? [Send me an email](mailto:salmaneworks@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/salmaneelhjouji/).
+
+</div>
