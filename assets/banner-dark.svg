@@ -1,48 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" fill="none">
   <defs>
-    <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.08"/>
     </pattern>
-    <radialGradient id="glow-dark" cx="85%" cy="18%" r="60%">
-      <stop offset="0%" stop-color="#E6323E" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#08090D" stop-opacity="0"/>
+    <radialGradient id="crimson-aura" cx="78%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#E6323E" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#E6323E" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="line-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6323E" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wave-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6323E" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FF5763" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#E6323E" stop-opacity="0.1"/>
+    </linearGradient>
   </defs>
 
-  <rect width="1000" height="230" rx="14" fill="#08090D"/>
-  <rect width="1000" height="230" rx="14" fill="url(#grid-dark)"/>
-  <rect width="1000" height="230" rx="14" fill="url(#glow-dark)"/>
-  <rect x="1" y="1" width="998" height="228" rx="13" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Native GitHub Dark Canvas Blend (#0D1117) -->
+  <rect width="1000" height="220" rx="12" fill="#0B0E14"/>
+  <rect width="1000" height="220" rx="12" fill="url(#dots-dark)"/>
+  <rect width="1000" height="220" rx="12" fill="url(#crimson-aura)"/>
+  <rect x="0.75" y="0.75" width="998.5" height="218.5" rx="11.25" stroke="#30363D" stroke-width="1.5"/>
 
-  <!-- Crimson corner accents -->
-  <path d="M 22 40 L 22 22 L 40 22" stroke="#E6323E" stroke-width="2.5" stroke-linecap="square"/>
-  <path d="M 978 190 L 978 208 L 960 208" stroke="#E6323E" stroke-width="2.5" stroke-linecap="square"/>
+  <!-- Left vertical crimson accent bar -->
+  <rect x="0" y="34" width="3.5" height="152" rx="1.75" fill="#E6323E"/>
 
-  <!-- Top telemetry row -->
-  <circle cx="48" cy="46" r="4" fill="#22C55E"/>
-  <text x="62" y="50" fill="#9499A8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.8">EMSI · 4TH YEAR · CASABLANCA, MA</text>
-  <text x="952" y="50" text-anchor="end" fill="#FF5763" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">CACHYOS // OMUX25</text>
+  <!-- Top minimal micro-header -->
+  <circle cx="46" cy="36" r="3.5" fill="#22C55E"/>
+  <text x="58" y="40" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">SALMANE EL HJOUJI // CASABLANCA, MA</text>
 
-  <!-- Main Wordmark -->
-  <text x="44" y="122" fill="#F5F4F0" font-family="Impact, 'Arial Narrow', system-ui, sans-serif" font-size="66" font-weight="800" letter-spacing="2">OMUX</text>
-  <text x="252" y="122" fill="#E6323E" font-family="Impact, 'Arial Narrow', system-ui, sans-serif" font-size="62" font-weight="800">/</text>
-  <text x="294" y="114" fill="#D5DAE6" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">Salmane El Hjouji</text>
+  <!-- CUSTOM GEOMETRIC VECTOR LOGOTYPE: "OMUX" (0% font fallback risk!) -->
+  <g transform="translate(44, 62)">
+    <!-- O -->
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M 10 0 H 46 L 56 10 V 58 L 46 68 H 10 L 0 58 V 10 Z M 15 14 V 54 H 41 V 14 Z" fill="#F5F4F0"/>
+    <!-- M -->
+    <path d="M 72 68 V 0 H 88 L 108 33 L 128 0 H 144 V 68 H 130 V 25 L 111 55 H 105 L 86 25 V 68 Z" fill="#F5F4F0"/>
+    <!-- U -->
+    <path d="M 160 0 H 175 V 53 H 201 V 0 H 216 V 58 L 206 68 H 170 L 160 58 Z" fill="#F5F4F0"/>
+    <!-- X (back slash white, signature forward slash crimson) -->
+    <path d="M 232 0 H 250 L 292 68 H 274 Z" fill="#F5F4F0"/>
+    <path d="M 274 0 H 292 L 250 68 H 232 Z" fill="#E6323E"/>
+  </g>
 
-  <!-- Subtitle -->
-  <text x="46" y="158" fill="#9CA3B4" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500">Building lean backend systems, native tools &amp; pcbuilder.ma — breaking things through CTFs &amp; security labs.</text>
+  <!-- Clean divider line under logotype -->
+  <rect x="44" y="148" width="520" height="1.5" fill="url(#line-fade)"/>
 
-  <!-- Bottom crisp pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">
-    <rect x="46" y="178" width="142" height="28" rx="6" fill="#E6323E" fill-opacity="0.18" stroke="#FF5763" stroke-opacity="0.5"/>
-    <text x="117" y="196" text-anchor="middle" fill="#FFD5D8">pcbuilder.ma</text>
+  <!-- Crisp single-line tagline + metadata (generous spacing, zero pills) -->
+  <text x="44" y="176" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">EMSI 4th Year · Cybersecurity &amp; Systems · Founder of pcbuilder.ma</text>
+  <text x="44" y="198" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">CachyOS  ·  CTFs &amp; DevSecOps  ·  Rust / Django / C++  ·  Oracle Free Tier</text>
 
-    <rect x="200" y="178" width="166" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.15"/>
-    <text x="283" y="196" text-anchor="middle" fill="#E2E6F0">Cybersecurity &amp; CTFs</text>
+  <!-- Right-side architectural silicon + signal schematic graphic -->
+  <g transform="translate(650, 22)">
+    <!-- Subtle concentric telemetry rings -->
+    <circle cx="170" cy="88" r="76" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    <circle cx="170" cy="88" r="54" stroke="#E6323E" stroke-opacity="0.26" stroke-width="1" stroke-dasharray="4 6"/>
 
-    <rect x="378" y="178" width="164" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.15"/>
-    <text x="460" y="196" text-anchor="middle" fill="#E2E6F0">Rust · Django · C++</text>
+    <!-- Isometric/architectural chip die -->
+    <rect x="132" y="50" width="76" height="76" rx="10" fill="#121620" stroke="#E6323E" stroke-width="1.75"/>
+    <rect x="148" y="66" width="44" height="44" rx="5" fill="#0B0E14" stroke="#F5F4F0" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="160" y="78" width="20" height="20" rx="2" fill="#E6323E"/>
 
-    <rect x="554" y="178" width="168" height="28" rx="6" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.15"/>
-    <text x="638" y="196" text-anchor="middle" fill="#E2E6F0">Oracle Free Tier</text>
+    <!-- Clean chip pins -->
+    <g stroke="#8B949E" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round">
+      <line x1="148" y1="38" x2="148" y2="48"/><line x1="163" y1="38" x2="163" y2="48"/><line x1="177" y1="38" x2="177" y2="48"/><line x1="192" y1="38" x2="192" y2="48"/>
+      <line x1="148" y1="128" x2="148" y2="138"/><line x1="163" y1="128" x2="163" y2="138"/><line x1="177" y1="128" x2="177" y2="138"/><line x1="192" y1="128" x2="192" y2="138"/>
+      <line x1="120" y1="66" x2="130" y2="66"/><line x1="120" y1="81" x2="130" y2="81"/><line x1="120" y1="95" x2="130" y2="95"/><line x1="120" y1="110" x2="130" y2="110"/>
+      <line x1="210" y1="66" x2="220" y2="66"/><line x1="210" y1="81" x2="220" y2="81"/><line x1="210" y1="95" x2="220" y2="95"/><line x1="210" y1="110" x2="220" y2="110"/>
+    </g>
+
+    <!-- Crisp signal trace running across -->
+    <path d="M 10 88 H 64 L 78 64 L 94 112 L 108 88 H 118" stroke="url(#wave-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 222 88 H 250 L 262 72 L 274 104 L 286 88 H 316" stroke="url(#wave-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Coordinate micro-label -->
+    <text x="314" y="18" text-anchor="end" fill="#FF5763" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">33.57°N 7.58°W</text>
+    <text x="314" y="172" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2">SYS // 05</text>
   </g>
 </svg>
