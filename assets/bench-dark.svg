@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" fill="none">
+  <rect width="1000" height="190" rx="14" fill="#08090D" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <!-- Vertical dividers -->
+  <line x1="333" y1="20" x2="333" y2="170" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <line x1="666" y1="20" x2="666" y2="170" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <!-- Column 1: Security & CTFs -->
+  <text x="28" y="42" fill="#FF5763" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">01 // SECURITY &amp; CTFS</text>
+  <text x="28" y="72" fill="#F5F4F0" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Break to Harden</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B6BCCB">
+    <text x="28" y="102">→ Web Security &amp; AppSec</text>
+    <text x="28" y="124">→ Linux Internals &amp; VM Labs</text>
+    <text x="28" y="146">→ DevSecOps &amp; CTF Challenges</text>
+    <text x="28" y="168" fill="#86EFAC">● EMSI Cybersecurity Track</text>
+  </g>
+
+  <!-- Column 2: Stack -->
+  <text x="361" y="42" fill="#FF5763" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">02 // CORE TOOLKIT</text>
+  <text x="361" y="72" fill="#F5F4F0" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Backend to Native</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B6BCCB">
+    <text x="361" y="102">→ Rust · Tauri v2 · Svelte 5</text>
+    <text x="361" y="124">→ Python · Django 6 · Ninja</text>
+    <text x="361" y="146">→ PHP · Symfony 8 · TypeScript</text>
+    <text x="361" y="168">→ C / C++ · PostgreSQL · Docker</text>
+  </g>
+
+  <!-- Column 3: The Bench -->
+  <text x="694" y="42" fill="#FF5763" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">03 // THE BENCH</text>
+  <text x="694" y="72" fill="#F5F4F0" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">CachyOS &amp; Silicon</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#B6BCCB">
+    <text x="694" y="102">→ OS   : CachyOS (Arch-based)</text>
+    <text x="694" y="124">→ CPU  : Ryzen 7 7800X3D</text>
+    <text x="694" y="146">→ GPU  : Radeon RX 9070 XT</text>
+    <text x="694" y="168">→ Cloud: Oracle Free Tier (0 MAD)</text>
+  </g>
+</svg>

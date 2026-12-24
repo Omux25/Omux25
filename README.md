@@ -1,85 +1,62 @@
 <div align="center">
+  <a href="https://omux25.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="OMUX // Salmane El Hjouji" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
 
-# Hi, I'm Salmane 👋
+  <br />
 
-### Software engineering student building backend systems, secure developer tooling, and native desktop applications
-
-Based in Casablanca, Morocco · Studying Software Engineering at EMSI Orangers
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salmaneworks@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmaneelhjouji/)
-
+  <p>
+    <a href="https://omux25.github.io"><strong>Portfolio</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://pcbuilder.ma"><strong>pcbuilder.ma</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/salmaneelhjouji/"><strong>LinkedIn</strong></a>
+    &nbsp;·&nbsp;
+    <a href="mailto:salmaneworks@gmail.com"><strong>Email</strong></a>
+    &nbsp;·&nbsp;
+    <code>Discord: omux25</code>
+  </p>
 </div>
 
 ---
 
-### About me
+### Flagship Production
 
-I build practical software with a focus on **backend engineering**, **systems**, and **security**. My recent work ranges from Django APIs and collaborative web platforms to native Windows applications built with Rust and Tauri.
+#### ⚡ [pcbuilder.ma](https://pcbuilder.ma) — Independent Moroccan PC Configurator & Price Engine
+> **Live Production · Oracle Cloud Free Tier (0 MAD/mo) · Zero Sponsored Rankings**
 
-- 🔭 Currently building backend and desktop projects with **Rust**, **Django**, and **TypeScript**
-- 🔐 Exploring **web security**, **Linux internals**, and **DevSecOps** through CTFs and isolated VM labs
-- 🧰 Comfortable developing on **Windows** and using **Linux** for backend work, scripting, and security labs
-- 🎯 Open to **backend, cybersecurity, and DevSecOps internship or junior opportunities**
+Aggregates live hardware pricing in **MAD** across Moroccan retailers (UltraPC, SetupGame, NextLevel PC, Techspace & more), sorts strictly lowest-to-highest without paid placements, and runs automated compatibility validation across sockets, clearances, and PSU budgets.
 
 ---
 
-### Featured projects
+### Selected Builds
 
-#### 🖥️ [Gemini Desktop](https://github.com/Omux25/gemini-desktop)
-
-> **Rust · Tauri v2 · Svelte 5 · TypeScript**
-
-A fast native Windows client for Google Gemini, designed around a lightweight desktop experience, global shortcuts, and efficient resource usage.
-
-#### 👥 [iJoin](https://github.com/Omux25/ijoin)
-
-> **Django 6 · Django Ninja · PostgreSQL · JWT · pytest**
-
-A community-first social platform where users discover and join thematic groups. It includes role-aware membership flows, invitations, notifications, an explore feed, interactive API documentation, and property-based tests.
-
-#### 🛒 [Crafted Symfony](https://github.com/Omux25/crafted-symfony)
-
-> **Symfony · Twig · PostgreSQL · Tailwind CSS**
-
-An e-commerce platform for artisanal products featuring vendor dashboards, role-based access control, and a visual-first storefront.
-
-#### 📊 [TechStore Dashboard](https://github.com/Omux25/techstore-dashboard)
-
-> **Vanilla JavaScript · Custom CSS · Chart.js · LocalStorage**
-
-A zero-framework e-commerce back-office SPA with inventory CRUD, live analytics, dark mode, modular CSS, and persistent local data.
+| Project | Stack | What it solves |
+| :--- | :--- | :--- |
+| **[gemini-desktop](https://github.com/Omux25/gemini-desktop)** | `Rust` · `Tauri v2` · `Svelte 5` · `TS` | Lightweight native desktop client for Google Gemini with global hotkeys and tiny memory overhead (no Electron bloat). |
+| **[ijoin](https://github.com/Omux25/ijoin)** | `Django 6` · `Django Ninja` · `PostgreSQL` · `JWT` | Community-first social platform built around Group Cards, RBAC membership flows, interactive API docs, and property-based pytest suites. |
+| **[crafted-symfony](https://github.com/Omux25/crafted-symfony)** | `Symfony 8` · `Twig` · `PostgreSQL` · `Tailwind` | Artisan marketplace featuring vendor dashboards, role-based access control, and a storefront for handmade products. |
+| **[techstore-dashboard](https://github.com/Omux25/techstore-dashboard)** | `Vanilla JS` · `Chart.js` · `CSS` | Zero-framework back-office SPA with inventory CRUD, live analytics, dark mode, and local persistence. |
+| **[vehicle-management-system](https://github.com/Omux25/vehicle-management-system)** | `C` · `C++` | CLI fleet manager built with doubly linked lists, custom sorting, file persistence, and manual memory management. |
 
 ---
 
-### Core toolkit
+### Security, Stack & Bench
 
-**Languages**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Backend and data**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-
-**Tools and platforms**
-
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bench-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bench-light.svg" />
+    <img alt="Security, Core Toolkit & The Bench" src="./assets/bench-dark.svg" width="100%" />
+  </picture>
+</div>
 
 ---
 
 <div align="center">
-
-Interested in collaborating or discussing an opportunity? [Send me an email](mailto:salmaneworks@gmail.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/salmaneelhjouji/).
-
+  <sub>Open to <strong>Cybersecurity</strong>, <strong>Backend</strong>, and <strong>DevSecOps</strong> internship opportunities — reach out via <a href="mailto:salmaneworks@gmail.com">salmaneworks@gmail.com</a>, <a href="https://www.linkedin.com/in/salmaneelhjouji/">LinkedIn</a>, or Discord (<code>omux25</code>).</sub>
 </div>

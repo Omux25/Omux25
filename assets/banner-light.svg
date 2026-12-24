@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" fill="none">
+  <defs>
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#0A0B0F" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="88%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#E6323E" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F5F4F0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1000" height="230" rx="14" fill="#F5F4F0"/>
+  <rect width="1000" height="230" rx="14" fill="url(#grid-light)"/>
+  <rect width="1000" height="230" rx="14" fill="url(#glow-light)"/>
+  <rect x="1" y="1" width="998" height="228" rx="13" stroke="#0A0B0F" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <path d="M 22 40 L 22 22 L 40 22" stroke="#E6323E" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M 978 190 L 978 208 L 960 208" stroke="#E6323E" stroke-width="2.5" stroke-linecap="square"/>
+
+  <circle cx="48" cy="46" r="4" fill="#16A34A"/>
+  <text x="62" y="50" fill="#4A4D58" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.8">EMSI · 4TH YEAR · CASABLANCA, MA</text>
+  <text x="952" y="50" text-anchor="end" fill="#E6323E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.6">CACHYOS // OMUX25</text>
+
+  <text x="44" y="122" fill="#0A0B0F" font-family="Impact, 'Arial Narrow', system-ui, sans-serif" font-size="66" font-weight="800" letter-spacing="2">OMUX</text>
+  <text x="252" y="122" fill="#E6323E" font-family="Impact, 'Arial Narrow', system-ui, sans-serif" font-size="62" font-weight="800">/</text>
+  <text x="294" y="114" fill="#181A22" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">Salmane El Hjouji</text>
+
+  <text x="46" y="158" fill="#4A4D58" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500">Building lean backend systems, native tools &amp; pcbuilder.ma — breaking things through CTFs &amp; security labs.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">
+    <rect x="46" y="178" width="142" height="28" rx="6" fill="#E6323E"/>
+    <text x="117" y="196" text-anchor="middle" fill="#FFFFFF">pcbuilder.ma</text>
+
+    <rect x="200" y="178" width="166" height="28" rx="6" fill="#0A0B0F" fill-opacity="0.06" stroke="#0A0B0F" stroke-opacity="0.18"/>
+    <text x="283" y="196" text-anchor="middle" fill="#0A0B0F">Cybersecurity &amp; CTFs</text>
+
+    <rect x="378" y="178" width="164" height="28" rx="6" fill="#0A0B0F" fill-opacity="0.06" stroke="#0A0B0F" stroke-opacity="0.18"/>
+    <text x="460" y="196" text-anchor="middle" fill="#0A0B0F">Rust · Django · C++</text>
+
+    <rect x="554" y="178" width="168" height="28" rx="6" fill="#0A0B0F" fill-opacity="0.06" stroke="#0A0B0F" stroke-opacity="0.18"/>
+    <text x="638" y="196" text-anchor="middle" fill="#0A0B0F">Oracle Free Tier</text>
+  </g>
+</svg>
