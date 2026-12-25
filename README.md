@@ -27,7 +27,7 @@
 ### Flagship Production
 
 #### [pcbuilder.ma](https://pcbuilder.ma) — Independent Moroccan PC Configurator & Price Engine
-> **Live Production · Oracle Cloud Free Tier (0 MAD/mo) · 0% Sponsored Rankings**
+> **Live Production · Self-Hosted Linux · 0% Sponsored Rankings**
 
 Aggregates live hardware pricing in **MAD** across Moroccan retailers (`UltraPC`, `SetupGame`, `NextLevel PC`, `Techspace` & more), ranks strictly lowest-to-highest with zero paid placements, and runs automated compatibility validation across CPU sockets, physical clearances, and PSU wattage budgets.
 
